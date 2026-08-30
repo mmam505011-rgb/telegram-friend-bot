@@ -1,0 +1,5 @@
+pyTelegramBotAPI
+groq
+supabase
+flask
+gunicorn
